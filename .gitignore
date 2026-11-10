@@ -1,0 +1,13 @@
+# secrets
+backend/.env
+# generated
+backend/.venv/
+backend/foodauditor.db*
+backend/uploads/*
+!backend/uploads/.gitkeep
+__pycache__/
+.pytest_cache/
+frontend/node_modules/
+frontend/dist/
+frontend/certs/*.pem
+.DS_Store
